@@ -380,6 +380,18 @@ html #detail .d-head h2{margin:0 0 6px}
   #home .more{padding-top:14px}
   #home .grid{gap:18px}
 }
+/* Carte roadmap : cadre outline + frise des versions (structure d'accueil d'origine) */
+#home .banner{background:transparent;border:2px solid var(--g700)}
+#home .banner:hover,#home .banner:focus-visible{background:var(--g800);border-color:var(--g500)}
+.timeline{display:flex;align-items:flex-start;position:relative;flex:0 1 460px;min-width:260px}
+.timeline::before{content:"";position:absolute;left:6px;right:6px;top:5px;height:2px;background:var(--g700)}
+.vd{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;position:relative}
+.vd b{width:12px;height:12px;border-radius:999px;background:var(--g500);border:2px solid var(--g900);transition:border-color .2s}
+.vd em{font:700 11px var(--body);font-style:normal;color:var(--g200)}
+.vd.next b{background:var(--g900);border:2px dashed var(--g200)}
+.banner:hover .vd b,.banner:focus-visible .vd b{border-color:var(--g800)}
+.banner:hover .vd.next b{border-color:var(--g200);background:var(--g800)}
+@media (max-width:900px){.banner .timeline{display:none}}
 </style>
 </head>
 <body>
@@ -401,6 +413,7 @@ html #detail .d-head h2{margin:0 0 6px}
       <a class="banner" href="#/roadmap">
         <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18M3 12l0 0"/><circle cx="6" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="18" cy="12" r="2"/><path d="M6 10V6M12 10V4M18 10V7"/></svg></span>
         <span class="banner-txt"><b data-t>Roadmap produit</b><span data-t>Ce qui est disponible maintenant, et ce qui arrive.</span></span>
+        <span class="timeline" aria-hidden="true"><span class="vd"><b></b><em>25.0</em></span><span class="vd"><b></b><em>25.1</em></span><span class="vd"><b></b><em>26.1</em></span><span class="vd"><b></b><em>26.2</em></span><span class="vd"><b></b><em>26.3</em></span><span class="vd"><b></b><em>26.4</em></span><span class="vd next"><b></b><em>…</em></span></span>
         <span class="more" data-t>Découvrir</span>
       </a>
     </section>
