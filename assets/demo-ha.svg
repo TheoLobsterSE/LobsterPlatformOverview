@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" font-family="Roboto, Arial, sans-serif">
+  <rect width="1000" height="640" rx="14" fill="#002E21"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#83ECB8"/></marker>
+    <style>
+      .box{fill:#095435;stroke:#0DD973;stroke-width:2;rx:10}
+      .opt{fill:#095435;stroke:#117F4A;stroke-width:2;stroke-dasharray:6 5;rx:10}
+      .t{fill:#fff;font-weight:700;font-size:20px;text-anchor:middle}
+      .s{fill:#83ECB8;font-size:14px;text-anchor:middle}
+      .l{fill:#83ECB8;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;font-weight:700}
+      .ln{stroke:#83ECB8;stroke-width:2;fill:none;marker-end:url(#a)}
+      .sep{stroke:#117F4A;stroke-width:1;stroke-dasharray:3 6}
+    </style>
+  </defs>
+  <text x="40" y="52" class="l">Clients</text>
+  <text x="40" y="162" class="l">DNS</text>
+  <text x="40" y="272" class="l">DMZ</text>
+  <text x="40" y="382" class="l">Contrôle</text>
+  <text x="40" y="492" class="l">Calcul</text>
+  <text x="40" y="602" class="l">Données</text>
+  <line class="sep" x1="30" y1="96" x2="970" y2="96"/><line class="sep" x1="30" y1="206" x2="970" y2="206"/>
+  <line class="sep" x1="30" y1="316" x2="970" y2="316"/><line class="sep" x1="30" y1="426" x2="970" y2="426"/>
+  <line class="sep" x1="30" y1="536" x2="970" y2="536"/>
+
+  <rect class="box" x="420" y="22" width="360" height="52"/>
+  <text class="t" x="600" y="55">Internet / clients</text>
+
+  <rect class="box" x="400" y="120" width="400" height="62"/>
+  <text class="t" x="600" y="148">Amazon Route 53</text>
+  <text class="s" x="600" y="168">Contrôle de santé toutes les 30 s · bascule DNS</text>
+
+  <rect class="box" x="290" y="230" width="270" height="62"/>
+  <text class="t" x="425" y="258">DMZ principale</text>
+  <text class="s" x="425" y="278">Active</text>
+  <rect class="opt" x="640" y="230" width="270" height="62"/>
+  <text class="t" x="775" y="258">DMZ secondaire</text>
+  <text class="s" x="775" y="278">En attente · reprend si la principale tombe</text>
+
+  <rect class="box" x="450" y="340" width="300" height="62"/>
+  <text class="t" x="600" y="368">Node Controller</text>
+  <text class="s" x="600" y="388">Bascule des nœuds : logiciel Lobster</text>
+
+  <rect class="box" x="290" y="450" width="270" height="62"/>
+  <text class="t" x="425" y="478">Nœud de travail 1</text>
+  <text class="s" x="425" y="498">Tailles S, M, L, XL, XXL</text>
+  <rect class="opt" x="640" y="450" width="270" height="62"/>
+  <text class="t" x="775" y="478">Nœud de travail 2</text>
+  <text class="s" x="775" y="498">Optionnel · répartition de charge</text>
+
+  <rect class="box" x="400" y="560" width="400" height="62"/>
+  <text class="t" x="600" y="588">Base de données (AWS Aurora)</text>
+  <text class="s" x="600" y="608">Lobster Cloud : bascule assurée par AWS</text>
+
+  <path class="ln" d="M600 74V120"/>
+  <path class="ln" d="M520 182L425 230"/><path class="ln" d="M680 182L775 230"/>
+  <path class="ln" d="M425 292L560 340"/><path class="ln" d="M775 292L640 340"/>
+  <path class="ln" d="M540 402L425 450"/><path class="ln" d="M660 402L775 450"/>
+  <path class="ln" d="M425 512L540 560"/><path class="ln" d="M775 512L660 560"/>
+</svg>
